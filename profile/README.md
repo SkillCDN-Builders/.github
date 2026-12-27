@@ -1,8 +1,8 @@
 # SkillCDN Builders
 
-**AI agents do the work, and people decide.** Now in beta: [join the waitlist](https://discord.gg/uJ5BQ89pqD).
+**Building the ark for the AI age.** Now in beta: [request to board](https://discord.gg/uJ5BQ89pqD).
 
-We are founders and makers who build games, apps, content and businesses with AI agents of our own, on one shared console, and tell each other what we learn.
+One person with a team of agents will build the next giant company. SkillCDN is the ark to survive that shift, together: agents do the work, people decide, and we tell each other what we learn.
 
 ## What a builder gets
 
